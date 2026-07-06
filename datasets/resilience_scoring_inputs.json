@@ -1,0 +1,25 @@
+{
+  "program": "Lighthouse Technology Enterprise Security Evolution",
+  "domain": "Domain 4",
+  "task": "Task 4 - Remediation Engineering & Resilience Scoring",
+  "phase": "Phase D - Resilience Scoring and Trend Analysis",
+  "measurement_date": "2026-07-05",
+  "weights": {
+    "attack_surface_reduction": 0.25,
+    "residual_risk_reduction": 0.25,
+    "control_effectiveness": 0.20,
+    "detection_visibility": 0.15,
+    "remediation_timeliness": 0.10,
+    "evidence_integrity": 0.05
+  },
+  "operational_metrics": {
+    "detection_visibility_score": 84,
+    "remediation_timeliness_score": 78,
+    "evidence_integrity_score": 92
+  },
+  "trend_baseline": {
+    "baseline_resilience_score": 46,
+    "previous_assessment_label": "Pre-remediation baseline",
+    "current_assessment_label": "Post-remediation validated state"
+  }
+}

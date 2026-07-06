@@ -1,0 +1,140 @@
+{
+  "program": "Lighthouse Technology Enterprise Security Evolution",
+  "domain": "Domain 4",
+  "task": "Task 4 - Remediation Engineering & Resilience Scoring",
+  "phase": "Phase B - Before/After Exposure Modeling",
+  "measurement_date": "2026-07-05",
+  "measurement_scale": {
+    "exposure_score": "1-25 where higher values represent greater exposure",
+    "residual_risk": "1-25 where higher values represent greater residual risk",
+    "control_effectiveness": "1-5 where higher values represent stronger control effectiveness"
+  },
+  "exposure_models": [
+    {
+      "model_id": "BA-NET-001",
+      "domain": "Network Security",
+      "source_domain": "Domain 3",
+      "exposure_category": "Firewall Policy Exposure",
+      "baseline_condition": "Broad, duplicate, and undocumented firewall rules allow unnecessary network access.",
+      "remediation_action": "Removed duplicate rules, restricted source and destination scope, documented business purpose, and enforced least-privilege traffic flows.",
+      "baseline_exposure_score": 18,
+      "post_remediation_exposure_score": 8,
+      "baseline_residual_risk": 16.2,
+      "post_remediation_residual_risk": 6.8,
+      "baseline_control_effectiveness": 2,
+      "post_remediation_control_effectiveness": 4,
+      "validation_method": "Firewall policy review, approved traffic-flow validation, and rule-base comparison.",
+      "evidence_required": [
+        "Firewall rule export",
+        "Before-and-after policy comparison",
+        "Approved traffic-flow test evidence",
+        "Control validation result"
+      ]
+    },
+    {
+      "model_id": "BA-NET-002",
+      "domain": "Network Security",
+      "source_domain": "Domain 3",
+      "exposure_category": "East-West Network Reachability",
+      "baseline_condition": "Unnecessary east-west paths permit lateral movement between enterprise segments.",
+      "remediation_action": "Implemented segmentation restrictions, enforced trust-boundary policy, and validated only approved inter-segment communication.",
+      "baseline_exposure_score": 20,
+      "post_remediation_exposure_score": 9,
+      "baseline_residual_risk": 18.0,
+      "post_remediation_residual_risk": 7.6,
+      "baseline_control_effectiveness": 2,
+      "post_remediation_control_effectiveness": 4,
+      "validation_method": "Segmentation test matrix, blocked-path validation, and approved-flow verification.",
+      "evidence_required": [
+        "VLAN or segmentation design",
+        "Firewall policy evidence",
+        "East-west traffic test results",
+        "Trust-boundary validation output"
+      ]
+    },
+    {
+      "model_id": "BA-DET-001",
+      "domain": "Detection Engineering",
+      "source_domain": "Domain 2",
+      "exposure_category": "Detection Coverage",
+      "baseline_condition": "Critical attack scenarios have incomplete telemetry coverage or unvalidated detection logic.",
+      "remediation_action": "Expanded telemetry sources, tuned detection logic, mapped alerts to attack scenarios, and validated alert generation.",
+      "baseline_exposure_score": 15,
+      "post_remediation_exposure_score": 7,
+      "baseline_residual_risk": 12.0,
+      "post_remediation_residual_risk": 5.2,
+      "baseline_control_effectiveness": 2,
+      "post_remediation_control_effectiveness": 4,
+      "validation_method": "SIEM search validation, detection test execution, alert review, and ATT&CK coverage mapping.",
+      "evidence_required": [
+        "Splunk search evidence",
+        "Detection-rule configuration",
+        "Alert output",
+        "ATT&CK mapping"
+      ]
+    },
+    {
+      "model_id": "BA-IAM-001",
+      "domain": "IAM Governance",
+      "source_domain": "Domain 4 Task 3",
+      "exposure_category": "Privileged Identity Exposure",
+      "baseline_condition": "Dormant privileged accounts, excessive group membership, and high-risk identity paths increase compromise impact.",
+      "remediation_action": "Removed unnecessary privileged membership, disabled or reviewed dormant accounts, and reduced high-risk privilege paths.",
+      "baseline_exposure_score": 22,
+      "post_remediation_exposure_score": 10,
+      "baseline_residual_risk": 20.0,
+      "post_remediation_residual_risk": 8.8,
+      "baseline_control_effectiveness": 1,
+      "post_remediation_control_effectiveness": 4,
+      "validation_method": "Privileged-group review, identity graph comparison, dormant-account check, and blast-radius recalculation.",
+      "evidence_required": [
+        "Privileged group membership export",
+        "Identity graph before-and-after summary",
+        "Dormant-account review evidence",
+        "IAM risk-register update"
+      ]
+    },
+    {
+      "model_id": "BA-IAM-002",
+      "domain": "IAM Governance",
+      "source_domain": "Domain 4 Task 3",
+      "exposure_category": "Service Account Governance",
+      "baseline_condition": "Service accounts lack accountable owners, scoped privileges, lifecycle review, or evidence of periodic validation.",
+      "remediation_action": "Assigned accountable owners, reduced privilege scope, documented purpose, and implemented review and validation requirements.",
+      "baseline_exposure_score": 17,
+      "post_remediation_exposure_score": 8,
+      "baseline_residual_risk": 14.5,
+      "post_remediation_residual_risk": 6.2,
+      "baseline_control_effectiveness": 2,
+      "post_remediation_control_effectiveness": 4,
+      "validation_method": "Service-account inventory review, owner-attestation check, privilege review, and lifecycle-control validation.",
+      "evidence_required": [
+        "Service-account inventory",
+        "Owner-attestation evidence",
+        "Privilege review output",
+        "Lifecycle validation result"
+      ]
+    },
+    {
+      "model_id": "BA-GRC-001",
+      "domain": "GRC Control Validation",
+      "source_domain": "Domain 4 Task 2",
+      "exposure_category": "Control Drift",
+      "baseline_condition": "Control failures and drift conditions are identified manually or without consistent evidence and remediation tracking.",
+      "remediation_action": "Implemented automated control testing, drift detection, evidence generation, and owner-assigned remediation workflow.",
+      "baseline_exposure_score": 16,
+      "post_remediation_exposure_score": 6,
+      "baseline_residual_risk": 13.5,
+      "post_remediation_residual_risk": 4.9,
+      "baseline_control_effectiveness": 2,
+      "post_remediation_control_effectiveness": 5,
+      "validation_method": "Automated control-test execution, drift detection output, evidence-manifest review, and remediation workflow validation.",
+      "evidence_required": [
+        "Control validation output",
+        "Drift detection evidence",
+        "Evidence manifest",
+        "Remediation register"
+      ]
+    }
+  ]
+}

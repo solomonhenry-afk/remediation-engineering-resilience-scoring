@@ -1,0 +1,48 @@
+{
+  "program": "Lighthouse Technology Enterprise Security Evolution",
+  "domain": "Domain 4",
+  "task": "Task 4 - Remediation Engineering & Resilience Scoring",
+  "phase": "Phase E - Risk Correlation, Remediation Prioritization, and Executive Remediation Intelligence",
+  "priority_scoring_method": {
+    "residual_risk_weight": 0.30,
+    "exposure_severity_weight": 0.20,
+    "validation_penalty_weight": 0.20,
+    "control_weakness_weight": 0.15,
+    "evidence_gap_weight": 0.05,
+    "business_impact_weight": 0.10
+  },
+  "business_impact_scores": {
+    "Firewall Policy Exposure": 80,
+    "East-West Network Reachability": 90,
+    "Detection Coverage": 75,
+    "Privileged Identity Exposure": 95,
+    "Service Account Governance": 85,
+    "Control Drift": 88
+  },
+  "remediation_ownership": {
+    "Firewall Policy Exposure": {
+      "owner_role": "Network Security Engineer",
+      "target_days": 14
+    },
+    "East-West Network Reachability": {
+      "owner_role": "Network Security Architect",
+      "target_days": 10
+    },
+    "Detection Coverage": {
+      "owner_role": "Detection Engineering Analyst",
+      "target_days": 21
+    },
+    "Privileged Identity Exposure": {
+      "owner_role": "Identity and Access Management Lead",
+      "target_days": 7
+    },
+    "Service Account Governance": {
+      "owner_role": "Identity Governance Analyst",
+      "target_days": 14
+    },
+    "Control Drift": {
+      "owner_role": "GRC Automation Engineer",
+      "target_days": 10
+    }
+  }
+}

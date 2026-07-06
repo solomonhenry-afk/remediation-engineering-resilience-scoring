@@ -1,0 +1,161 @@
+{
+  "program": "Lighthouse Technology Enterprise Security Evolution",
+  "domain": "Domain 4",
+  "task": "Task 4 - Remediation Engineering & Resilience Scoring",
+  "phase": "Phase E - Risk Correlation, Remediation Prioritization, and Executive Remediation Intelligence",
+  "enterprise_resilience_score": 70.14,
+  "resilience_level": "Developing",
+  "remediation_metrics": {
+    "total_items": 6,
+    "critical_items": 0,
+    "high_items": 0,
+    "medium_items": 0,
+    "low_items": 6
+  },
+  "remediation_register": [
+    {
+      "remediation_id": "RI-IAM-001",
+      "model_id": "BA-IAM-001",
+      "domain": "IAM Governance",
+      "source_domain": "Domain 4 Task 3",
+      "exposure_category": "Privileged Identity Exposure",
+      "validation_status": "Pass",
+      "post_remediation_exposure_score": 10,
+      "post_remediation_residual_risk": 8.8,
+      "control_effectiveness": 4,
+      "exposure_reduction_percentage": 54.55,
+      "residual_risk_reduction_percentage": 56.0,
+      "priority_score": 33.06,
+      "priority": "Low",
+      "owner_role": "Identity and Access Management Lead",
+      "target_remediation_date": "2026-07-13",
+      "treatment_recommendation": "Maintain continuous validation and monitor for drift. No immediate remediation action is required.",
+      "evidence_required": [
+        "Privileged group membership export",
+        "Identity graph before-and-after summary",
+        "Dormant-account review evidence",
+        "IAM risk-register update"
+      ]
+    },
+    {
+      "remediation_id": "RI-NET-002",
+      "model_id": "BA-NET-002",
+      "domain": "Network Security",
+      "source_domain": "Domain 3",
+      "exposure_category": "East-West Network Reachability",
+      "validation_status": "Pass",
+      "post_remediation_exposure_score": 9,
+      "post_remediation_residual_risk": 7.6,
+      "control_effectiveness": 4,
+      "exposure_reduction_percentage": 55.0,
+      "residual_risk_reduction_percentage": 57.78,
+      "priority_score": 30.32,
+      "priority": "Low",
+      "owner_role": "Network Security Architect",
+      "target_remediation_date": "2026-07-16",
+      "treatment_recommendation": "Maintain continuous validation and monitor for drift. No immediate remediation action is required.",
+      "evidence_required": [
+        "VLAN or segmentation design",
+        "Firewall policy evidence",
+        "East-west traffic test results",
+        "Trust-boundary validation output"
+      ]
+    },
+    {
+      "remediation_id": "RI-NET-001",
+      "model_id": "BA-NET-001",
+      "domain": "Network Security",
+      "source_domain": "Domain 3",
+      "exposure_category": "Firewall Policy Exposure",
+      "validation_status": "Pass",
+      "post_remediation_exposure_score": 8,
+      "post_remediation_residual_risk": 6.8,
+      "control_effectiveness": 4,
+      "exposure_reduction_percentage": 55.56,
+      "residual_risk_reduction_percentage": 58.02,
+      "priority_score": 27.56,
+      "priority": "Low",
+      "owner_role": "Network Security Engineer",
+      "target_remediation_date": "2026-07-20",
+      "treatment_recommendation": "Maintain continuous validation and monitor for drift. No immediate remediation action is required.",
+      "evidence_required": [
+        "Firewall rule export",
+        "Before-and-after policy comparison",
+        "Approved traffic-flow test evidence",
+        "Control validation result"
+      ]
+    },
+    {
+      "remediation_id": "RI-IAM-002",
+      "model_id": "BA-IAM-002",
+      "domain": "IAM Governance",
+      "source_domain": "Domain 4 Task 3",
+      "exposure_category": "Service Account Governance",
+      "validation_status": "Pass",
+      "post_remediation_exposure_score": 8,
+      "post_remediation_residual_risk": 6.2,
+      "control_effectiveness": 4,
+      "exposure_reduction_percentage": 52.94,
+      "residual_risk_reduction_percentage": 57.24,
+      "priority_score": 27.34,
+      "priority": "Low",
+      "owner_role": "Identity Governance Analyst",
+      "target_remediation_date": "2026-07-20",
+      "treatment_recommendation": "Maintain continuous validation and monitor for drift. No immediate remediation action is required.",
+      "evidence_required": [
+        "Service-account inventory",
+        "Owner-attestation evidence",
+        "Privilege review output",
+        "Lifecycle validation result"
+      ]
+    },
+    {
+      "remediation_id": "RI-DET-001",
+      "model_id": "BA-DET-001",
+      "domain": "Detection Engineering",
+      "source_domain": "Domain 2",
+      "exposure_category": "Detection Coverage",
+      "validation_status": "Pass",
+      "post_remediation_exposure_score": 7,
+      "post_remediation_residual_risk": 5.2,
+      "control_effectiveness": 4,
+      "exposure_reduction_percentage": 53.33,
+      "residual_risk_reduction_percentage": 56.67,
+      "priority_score": 24.34,
+      "priority": "Low",
+      "owner_role": "Detection Engineering Analyst",
+      "target_remediation_date": "2026-07-27",
+      "treatment_recommendation": "Maintain continuous validation and monitor for drift. No immediate remediation action is required.",
+      "evidence_required": [
+        "Splunk search evidence",
+        "Detection-rule configuration",
+        "Alert output",
+        "ATT&CK mapping"
+      ]
+    },
+    {
+      "remediation_id": "RI-GRC-001",
+      "model_id": "BA-GRC-001",
+      "domain": "GRC Control Validation",
+      "source_domain": "Domain 4 Task 2",
+      "exposure_category": "Control Drift",
+      "validation_status": "Pass",
+      "post_remediation_exposure_score": 6,
+      "post_remediation_residual_risk": 4.9,
+      "control_effectiveness": 5,
+      "exposure_reduction_percentage": 62.5,
+      "residual_risk_reduction_percentage": 63.7,
+      "priority_score": 21.48,
+      "priority": "Low",
+      "owner_role": "GRC Automation Engineer",
+      "target_remediation_date": "2026-07-16",
+      "treatment_recommendation": "Maintain continuous validation and monitor for drift. No immediate remediation action is required.",
+      "evidence_required": [
+        "Control validation output",
+        "Drift detection evidence",
+        "Evidence manifest",
+        "Remediation register"
+      ]
+    }
+  ]
+}

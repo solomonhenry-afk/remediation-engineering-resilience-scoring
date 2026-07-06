@@ -1,0 +1,68 @@
+{
+  "program": "Lighthouse Technology Enterprise Security Evolution",
+  "domain": "Domain 4",
+  "task": "Task 4 - Remediation Engineering & Resilience Scoring",
+  "baseline_date": "2026-07-05",
+  "remediation_categories": [
+    {
+      "category_id": "REM-NET-001",
+      "domain_source": "Domain 3",
+      "category": "Firewall Policy Exposure",
+      "baseline_exposure_score": 18,
+      "baseline_residual_risk": 16.2,
+      "target_exposure_score": 8,
+      "target_residual_risk": 7.0,
+      "success_metric": "Reduce broad, duplicate, and undocumented firewall rules while preserving approved business flows."
+    },
+    {
+      "category_id": "REM-NET-002",
+      "domain_source": "Domain 3",
+      "category": "East-West Network Reachability",
+      "baseline_exposure_score": 20,
+      "baseline_residual_risk": 18.0,
+      "target_exposure_score": 9,
+      "target_residual_risk": 8.0,
+      "success_metric": "Reduce unnecessary lateral movement paths through segmentation and trust-boundary enforcement."
+    },
+    {
+      "category_id": "REM-DET-001",
+      "domain_source": "Domain 2",
+      "category": "Detection Coverage",
+      "baseline_exposure_score": 15,
+      "baseline_residual_risk": 12.0,
+      "target_exposure_score": 7,
+      "target_residual_risk": 5.5,
+      "success_metric": "Increase validated telemetry and detection coverage for critical attack scenarios."
+    },
+    {
+      "category_id": "REM-IAM-001",
+      "domain_source": "Domain 4 Task 3",
+      "category": "Privileged Identity Exposure",
+      "baseline_exposure_score": 22,
+      "baseline_residual_risk": 20.0,
+      "target_exposure_score": 10,
+      "target_residual_risk": 9.0,
+      "success_metric": "Reduce dormant privileged accounts, excessive access, and high-risk privilege paths."
+    },
+    {
+      "category_id": "REM-IAM-002",
+      "domain_source": "Domain 4 Task 3",
+      "category": "Service Account Governance",
+      "baseline_exposure_score": 17,
+      "baseline_residual_risk": 14.5,
+      "target_exposure_score": 8,
+      "target_residual_risk": 6.5,
+      "success_metric": "Establish ownership, privilege scope, lifecycle review, and evidence for service accounts."
+    },
+    {
+      "category_id": "REM-GRC-001",
+      "domain_source": "Domain 4 Task 2",
+      "category": "Control Drift",
+      "baseline_exposure_score": 16,
+      "baseline_residual_risk": 13.5,
+      "target_exposure_score": 6,
+      "target_residual_risk": 5.0,
+      "success_metric": "Detect and remediate control drift through automated validation and evidence generation."
+    }
+  ]
+}

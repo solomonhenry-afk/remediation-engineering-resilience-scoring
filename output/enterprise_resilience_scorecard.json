@@ -1,0 +1,50 @@
+{
+  "program": "Lighthouse Technology Enterprise Security Evolution",
+  "domain": "Domain 4",
+  "task": "Task 4 - Remediation Engineering & Resilience Scoring",
+  "phase": "Phase D - Resilience Scoring and Trend Analysis",
+  "measurement_date": "2026-07-05",
+  "enterprise_resilience_score": 70.14,
+  "resilience_level": "Developing",
+  "validation_assurance_score": 100,
+  "trend": {
+    "baseline_resilience_score": 46,
+    "current_resilience_score": 70.14,
+    "score_improvement": 24.14,
+    "baseline_label": "Pre-remediation baseline",
+    "current_label": "Post-remediation validated state"
+  },
+  "dimension_scores": {
+    "attack_surface_reduction": {
+      "score": 55.65,
+      "weight": 0.25
+    },
+    "residual_risk_reduction": {
+      "score": 58.23,
+      "weight": 0.25
+    },
+    "control_effectiveness": {
+      "score": 83.33,
+      "weight": 0.2
+    },
+    "detection_visibility": {
+      "score": 84,
+      "weight": 0.15
+    },
+    "remediation_timeliness": {
+      "score": 78,
+      "weight": 0.1
+    },
+    "evidence_integrity": {
+      "score": 92,
+      "weight": 0.05
+    }
+  },
+  "recommended_focus_areas": [
+    "Continue scheduled validation of firewall and segmentation controls.",
+    "Monitor privileged identity paths and service-account lifecycle evidence.",
+    "Maintain detection coverage validation against high-risk attack scenarios.",
+    "Recalculate resilience scores when control drift or new attack paths are identified.",
+    "Use validation results to prioritize remediation work by residual-risk reduction."
+  ]
+}
